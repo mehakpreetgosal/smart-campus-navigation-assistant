@@ -1,0 +1,77 @@
+{
+"101": {
+"name": "Music Lab 1",
+"floor": "First Floor",
+"building": "Emerging Technology Complex",
+"type": "Laboratory",
+"department": "Music",
+"nearby": ["102", "103", "Stairs-South"],
+"node": "Node-101"
+},
+
+"108": {
+"name": "Web Development Lab",
+"floor": "First Floor",
+"department": "Computer Science",
+"type": "Laboratory",
+"nearby": ["109", "Lift-A"],
+"node": "Node-108"
+},
+
+"109": {
+"name": "Computer Graphics Lab",
+"floor": "First Floor",
+"department": "Computer Science",
+"type": "Laboratory",
+"nearby": ["108", "110"],
+"node": "Node-109"
+},
+
+"110": {
+"name": "Research Lab",
+"floor": "First Floor",
+"department": "Computer Science",
+"node": "Node-110"
+},
+
+"111": {
+"name": "TOM Lab",
+"floor": "First Floor",
+"department": "Computer Science",
+"type": "Classroom",
+"node": "Node-111"
+},
+
+"Admission Cell": {
+"floor": "Ground Floor",
+"type": "Office",
+"node": "Node-001"
+},
+
+"Registrar": {
+"floor": "Fourth Floor",
+"type": "Office",
+"node": "Node-401"
+},
+
+"Biotechnology Lab 1": {
+"floor": "First Floor",
+"type": "Laboratory",
+"node": "Node-BIO1"
+},
+
+"Plant Tissue Culture Lab": {
+"floor": "First Floor",
+"node": "Node-PTC1"
+},
+
+"Botany Lab 1": {
+"floor": "Sixth Floor",
+"node": "Node-BOT1"
+},
+
+"Agronomy and Meteorology Lab": {
+"floor": "Sixth Floor",
+"node": "Node-AGR1"
+}
+}

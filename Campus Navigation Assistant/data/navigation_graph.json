@@ -1,0 +1,48 @@
+{
+  "Node-Entrance": {
+    "Node-Reception": 1,
+    "Node-Lift-A": 1,
+    "Node-Stairs-S1": 1
+  },
+
+  "Node-Lift-A": {
+    "Node-Entrance": 1,
+    "Node-001": 1,
+    "Node-101": 1,
+    "Node-201": 1,
+    "Node-301": 1,
+    "Node-401": 1,
+    "Node-501": 1,
+    "Node-601": 1
+  },
+
+  "Node-108": {
+    "Node-109": 1,
+    "Node-Lift-A": 2
+  },
+
+  "Node-109": {
+    "Node-108": 1,
+    "Node-110": 1
+  },
+
+  "Node-110": {
+    "Node-109": 1,
+    "Node-111": 1
+  },
+
+  "Node-111": {
+    "Node-110": 1,
+    "Node-112": 1
+  },
+
+  "Node-001": {
+    "Node-Lift-A": 1,
+    "Node-002": 1
+  },
+
+  "Node-401": {
+    "Node-402": 1,
+    "Node-Lift-A": 1
+  }
+}
